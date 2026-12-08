@@ -1,0 +1,10 @@
+[
+  {
+    "modid": "${modId}",
+    "name": "${modName}",
+    "description": "Pan for gold at a Panning Table with a timing mini-game.",
+    "version": "${modVersion}",
+    "mcversion": "${minecraftVersion}",
+    "authorList": []
+  }
+]
